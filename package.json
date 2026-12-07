@@ -1,11 +1,13 @@
 {
+ "type": "module",
  "scripts": {
   "start": "static-server",
   "lint": "eslint \"./**/*.js\""
  },
  "devDependencies": {
-  "eslint": "^7.32.0",
+  "eslint": "^10.16.0",
   "eslint-config-mdcs": "^4.2.3",
+  "globals": "^16.5.0",
   "static-server": "^2.2.1"
  }
 }
